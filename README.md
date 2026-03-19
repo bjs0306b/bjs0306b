@@ -1,8 +1,4 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=wave&color=auto&height=220&section=header&text=효율적인%20반복%20패턴을%20만드는%20개발자&fontSize=40&fontAlignY=35" />
-</div>
-
-<div align="center">
   <h2>안녕하세요! 시스템의 안정성을 책임지는 프론트엔드 개발자 방지섭입니다 💻</h2>
 </div>
 <br>

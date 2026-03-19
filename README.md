@@ -1,4 +1,4 @@
-## Hi there 👋
+![header](https://capsule-render.vercel.app/api?type=wave&color=auto&height=300&section=header&text=쓰고싶은말&fontSize=90)
 
 <!--
 **bjs0306b/bjs0306b** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

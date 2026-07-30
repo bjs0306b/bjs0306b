@@ -51,7 +51,7 @@
   - 관광지 5만 건 복합 인덱스로 검색 **300ms → 1ms**, Bulk Upsert로 동기화 오버헤드 90%↓
   - 로컬 → Docker Compose → k3s 3-tier로 인프라를 단계적으로 진화, 무중단 배포·Circuit Breaker·모니터링 구축
 
-- **SeatSeeker — 객체 탐지 기반 공유 공간 실시간 좌석 확인 서비스**
+- **[SeatSeeker](https://github.com/CAPSTONE-SEATSEEKER/Client) — 객체 탐지 기반 공유 공간 실시간 좌석 확인 서비스**
   - Front-end 전담 (React + TypeScript), 라이브러리 없이 터치 이벤트 직접 제어한 커스텀 Bottom Sheet 구현
   - Playwright E2E + GitHub Actions CI → Vercel CD 파이프라인 구축
 

@@ -15,15 +15,7 @@
 
 ### 🚀 Projects
 
-#### 1. [HaruRoute](https://github.com/HaruRoute/artifact) — RAG 챗봇 기반 AI 여행 플래너
-> `Backend` `Infra` `AI` 전 영역 주도 · Spring Boot / FastAPI / k3s · 2026.05 ~ 2026.06
-
-- k6 부하 테스트로 병목을 DB I/O로 특정 → 캐싱·커넥션 풀·HPA 적용해 **p95 1,310ms → 315ms (76% 개선)**
-- 관광지 5만 건 복합 인덱스로 검색 **300ms → 1ms**, Bulk Upsert로 동기화 오버헤드 90%↓
-- 로컬 → Docker Compose → k3s 3-tier로 인프라를 단계적으로 진화, 무중단 배포·Circuit Breaker·모니터링 구축
-- 팀 외부에서도 쓸 수 있게 **OPEN API 연동 규격서**를 별도 문서로 작성
-
-#### 2. [F.A.S.T.](https://github.com/bjs0306b/fast-autonomous-forklift) — AI 무인 지게차 물류 자동화 🏆 SSAFY 공통 PJT 3등
+#### 1. [F.A.S.T.](https://github.com/bjs0306b/fast-autonomous-forklift) — AI 무인 지게차 물류 자동화 🏆 SSAFY 공통 PJT 3등
 > `Scrum Master` `Backend` `AI · Vision · Control` · 6인 팀 · Java / Spring / PyTorch / TensorRT / ROS 2 · 2026.07 ~ 2026.08
 
 - **다중 차량 교통 제어 서비스**(Java · Spring) — 본문 3,978 + 테스트 1,558줄, **테스트 98케이스**. MQTT로 받은 위치·상태로 충돌을 예측해 STOP/RESUME 발행
@@ -32,6 +24,14 @@
 - 실물 측정 KPI 전 항목 통과 — 치수 오차 **평균 0.66mm**(KPI 4mm), 온보드 추론 종단 **44.96ms**(KPI 100ms), 파렛트 구멍 검출 재현율 **99.5%**
 - GitLab CI 자동 배포 — 빌드 단계 테스트 실패 시 배포 중단, 기동 후 헬스체크 실패 시 **직전 이미지로 롤백**
 - 팀 572커밋 중 **334건(58%, develop 기준)**, 담당 Jira 이슈 62건 전량 완료
+
+#### 2. [HaruRoute](https://github.com/HaruRoute/artifact) — RAG 챗봇 기반 AI 여행 플래너
+> `Backend` `Infra` `AI` 전 영역 주도 · Spring Boot / FastAPI / k3s · 2026.05 ~ 2026.06
+
+- k6 부하 테스트로 병목을 DB I/O로 특정 → 캐싱·커넥션 풀·HPA 적용해 **p95 1,310ms → 315ms (76% 개선)**
+- 관광지 5만 건 복합 인덱스로 검색 **300ms → 1ms**, Bulk Upsert로 동기화 오버헤드 90%↓
+- 로컬 → Docker Compose → k3s 3-tier로 인프라를 단계적으로 진화, 무중단 배포·Circuit Breaker·모니터링 구축
+- 팀 외부에서도 쓸 수 있게 **OPEN API 연동 규격서**를 별도 문서로 작성
 
 #### 3. HairFolio — 헤어살롱 예약 중개 플랫폼 (외주, 1인 풀스택)
 > `Backend` `Web` `App` `Infra` 전 영역 1인 전담 · Spring Boot 3.5 / React / React Native / GCP · 2026.07, 집중 개발 21일

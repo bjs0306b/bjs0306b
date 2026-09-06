@@ -31,7 +31,6 @@
 - k6 부하 테스트로 병목을 DB I/O로 특정 → 캐싱·커넥션 풀·HPA 적용해 **p95 1,310ms → 315ms (76% 개선)**
 - 관광지 5만 건 복합 인덱스로 검색 **300ms → 1ms**, Bulk Upsert로 동기화 오버헤드 90%↓
 - 로컬 → Docker Compose → k3s 3-tier로 인프라를 단계적으로 진화, 무중단 배포·Circuit Breaker·모니터링 구축
-- 팀 외부에서도 쓸 수 있게 **OPEN API 연동 규격서**를 별도 문서로 작성
 
 #### 3. HairFolio — 헤어살롱 예약 중개 플랫폼 (외주, 1인 풀스택)
 > `Backend` `Web` `App` `Infra` 전 영역 1인 전담 · Spring Boot 3.5 / React / React Native / GCP · 2026.07, 집중 개발 21일

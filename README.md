@@ -16,12 +16,12 @@
 ### 🚀 Projects
 
 #### 1. [F.A.S.T.](https://github.com/bjs0306b/fast-autonomous-forklift) — AI 무인 지게차 물류 자동화 🏆 SSAFY 공통 PJT 3등
-> `Scrum Master` `Backend` `AI · Vision · Control` · 6인 팀 · Java / Spring / PyTorch / TensorRT / ROS 2 · 2026.07 ~ 2026.08
+> `Scrum Master` `AI · Vision · Control` · 6인 팀 · PyTorch / TensorRT / ROS 2 · Java(교통 제어 부분 참여) · 2026.07 ~ 2026.08
 
-- **다중 차량 교통 제어 서비스**(Java · Spring) — 본문 3,978 + 테스트 1,558줄, **테스트 98케이스**. MQTT로 받은 위치·상태로 충돌을 예측해 STOP/RESUME 발행
+- **백엔드 교통 제어에 실물 검증 단계에서 참여**(Java · Spring) — 팀원이 이식한 주기 상태기계 748줄 중 **349줄** 작성. 일방통행 순환 규칙 복원 · 랙 만차 시 복귀 · 좌표가 아닌 실제 적재 여부로 판정
   - 설계 원칙을 코드에 명문화: *낡은 좌표로는 안전을 선언하지 않는다 · 사람이 세운 것을 기계가 풀지 않는다 · 명령은 상태가 바뀔 때만 발행한다*
 - **스크럼 마스터** — 요구사항 명세 600줄을 `FR-101-1` 계층 번호로 쪼개 Jira 이슈와 1:1 대응. 팀원 5명에게 배정한 이슈 **100건+**, KPT 회고 3회 운영
-- 실물 측정 KPI 전 항목 통과 — 치수 오차 **평균 0.66mm**(KPI 4mm), 온보드 추론 종단 **44.96ms**(KPI 100ms), 파렛트 구멍 검출 재현율 **99.5%**
+- 실물 측정 KPI 전 항목 통과 — 치수 오차 **평균 0.66mm**(실물 박스 6.6mm의 1/10 환산, KPI 4mm), 온보드 추론 종단 **44.96ms**(KPI 100ms), 파렛트 구멍 검출 재현율 **99.5%**
 - GitLab CI 자동 배포 — 빌드 단계 테스트 실패 시 배포 중단, 기동 후 헬스체크 실패 시 **직전 이미지로 롤백**
 - 팀 572커밋 중 **334건(58%, develop 기준)**, 담당 Jira 이슈 62건 전량 완료
 
@@ -36,9 +36,9 @@
 > `Backend` `Web` `App` `Infra` 전 영역 1인 전담 · Spring Boot 3.5 / React / React Native / GCP · 2026.07, 집중 개발 21일
 > ※ 외주 계약상 저장소·서비스 주소·기능 상세는 비공개입니다.
 
-- 21일간 커밋 **465건**, PR **281건**, 도메인 엔티티 27개, 소스 파일 약 420개 — 웹·앱·서버 3개 채널 동시 개발
+- 커밋 **465건**(21일 연속에 460건), PR **281건**, 도메인 엔티티 27개, 소스 파일 약 420개 — 웹·앱·서버 3개 채널 동시 개발
 - 백엔드 테스트 **61파일 / 303케이스**, Cloud Run + Cloud SQL 배포에 Prometheus·Grafana 알림까지 연결
-- **AI 협업 하네스를 직접 설계** — `push`를 가로채는 훅으로 타입체크·테스트를 강제하고, 편집 도구를 뺀 **읽기 전용 검토 에이전트 5종**으로 작성자와 검토자를 분리. AI 제안 **기각 32건**을 PR 템플릿에 이유와 함께 기록
+- **AI 협업 하네스를 직접 설계** — push 전 훅이 게이트 체크리스트를 재주입하고 턴 종료 시 타입체크를 강제(exit 2)하며, 편집 도구를 뺀 **읽기 전용 검토 에이전트 5종**으로 작성자와 검토자를 분리. AI 제안 **기각 32건**을 PR 템플릿에 이유와 함께 기록
 - k6로 한계점 탐색(100 VU 실패율 0%·p95 240ms → 200 VU에서 p95 972ms 포화). 동일 부하에서 로컬 p95 34ms vs 배포 환경 25초를 근거로 **병목이 코드가 아닌 배포 용량**임을 특정
 
 #### 4. [LearnBridge](https://github.com/2025SWDesign/Frontend) — RBAC 통합 학사 관리 플랫폼
@@ -99,7 +99,7 @@
 
 | 스택 | 어디서 | 무엇을 남겼나 |
 | --- | --- | --- |
-| **Java · Spring Boot** | HaruRoute · F.A.S.T. · HairFolio | 다중 차량 교통 제어 5,536줄 / 테스트 98케이스, 백엔드 테스트 303케이스 |
+| **Java · Spring Boot** | HaruRoute · HairFolio · F.A.S.T. | HaruRoute 백엔드 blame 90% · HairFolio 백엔드 테스트 303케이스 · F.A.S.T. 교통 제어 상태기계 349줄 참여 |
 | **MySQL** | 3개 프로젝트 | 5만 건 복합 인덱스 검색 300ms → 1ms, Bulk Upsert로 동기화 오버헤드 90%↓ |
 | **Docker · Kubernetes(k3s)** | HaruRoute | 3-tier 책임 분리, 무중단 배포 · HPA · Circuit Breaker · PDB |
 | **k6 · Grafana · Prometheus** | HaruRoute · HairFolio | p95 1,310ms → 315ms(76%↓), 포화점 100 VU 특정 |
